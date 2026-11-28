@@ -30,6 +30,7 @@ export function Nav({ lang, onLangChange }: Props) {
         <a href="#gallery">{t.navGallery}</a>
         <a href="#coming-soon">{t.navComingSoon}</a>
         <a href="#media">{t.navMedia}</a>
+        <a href="#s1-offers">{t.navOffers}</a>
         <a href="#about">{t.navAbout}</a>
       </nav>
       <LanguageToggle lang={lang} onChange={onLangChange} />

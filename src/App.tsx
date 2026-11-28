@@ -7,6 +7,7 @@ import { MidAutumn } from './components/MidAutumn'
 import { Gallery } from './components/Gallery'
 import { ComingSoon } from './components/ComingSoon'
 import { Media } from './components/Media'
+import { S1Offers } from './components/S1Offers'
 import { About } from './components/About'
 import { Share } from './components/Share'
 import { Footer } from './components/Footer'
@@ -27,6 +28,7 @@ export default function App() {
         <Gallery lang={lang} />
         <ComingSoon lang={lang} />
         <Media lang={lang} />
+        <S1Offers lang={lang} />
         <About lang={lang} />
         <Share lang={lang} />
       </main>
